@@ -102,6 +102,13 @@ footnote{
   color:#666;
 }
 
+.compact .pull-right img{
+  max-height: 58vh;
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+}
+
 </style>
 
 
@@ -515,26 +522,55 @@ class: compact
 
 ---
 
-# Variación Interna del Ámbito
-
-## Abundancia Poblacional
+## Variación Interna del Ámbito. Abundancia Poblacional
 
 .pull-left[
-### Patrones Observados:
+.small[
+### Patrones observados
 1. **Autocorrelación espacial**
 2. **Abundancia máxima** cerca del centro
 3. **Abundancia baja** en los bordes
 4. **Alta variabilidad** en el centro
-5. **Excepción**: Bordes "duros" (costas)
+5. **Excepción**: bordes "duros" (costas)
+]
 ]
 
 .pull-right[
-```{r, out.width="100%"}
-knitr::include_graphics("https://via.placeholder.com/400x300/3F51B5/white?text=Gradiente+Abundancia%0ACentro+→+Periferia")
+```{r, echo=FALSE, out.width="100%"}
+knitr::include_graphics("img/centro_abundante.jpg")
 ```
-
-*Patrón típico: abundancia alta y variable en el centro, baja en la periferia*
 ]
+
+.tiny[
+Fuente: Ecography (2025), 2025(9), publicado el 27 May 2025. DOI: 10.1002/ecog.07711.
+]
+
+.tiny[
+Patrón típico: abundancia alta y variable en el centro, baja en la periferia.
+]
+
+<!-- ## Variación Interna del Ámbito. Abundancia Poblacional -->
+
+<!-- .pull-left[ -->
+<!-- ### Patrones Observados: -->
+<!-- 1. **Autocorrelación espacial** -->
+<!-- 2. **Abundancia máxima** cerca del centro -->
+<!-- 3. **Abundancia baja** en los bordes -->
+<!-- 4. **Alta variabilidad** en el centro -->
+<!-- 5. **Excepción**: Bordes "duros" (costas) -->
+<!-- ] -->
+
+<!-- .pull-right[ -->
+<!-- ```{r, out.height="80vh"} -->
+<!-- knitr::include_graphics("img/centro_abundante.jpg") -->
+<!-- ``` -->
+<!-- ] -->
+
+<!-- Fuente: -->
+<!-- Ecography, Volume: 2025, Issue: 9, First published: 27 May 2025, DOI: (10.1002/ecog.07711) https://nsojournals.onlinelibrary.wiley.com/doi/full/10.1002/ecog.07711 -->
+
+<!-- *Patrón típico: abundancia alta y variable en el centro, baja en la periferia* -->
+
 
 ---
 class: compact
